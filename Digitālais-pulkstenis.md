@@ -8,7 +8,7 @@ Komandas bilde:
 Apraksts (Pa nedēļām)
 1. Nedēļa (26.03.2019)  izdomājām pulksteņa dizainu un kā tas izskatīsies un sākam domāt kā izveidot tā prototipu. Sākām aprakstīt mūsu idejas un lietas kas ir vajadzīgas.
 
-2. Nedēļa (2.04.2019)
+2. Nedēļa (2.04.2019) Sākām strādāt ar arduino un uztaisijām mazu paraugu uz breadboard. 
 
 3. Nedēļa (9.04.2019)
 
