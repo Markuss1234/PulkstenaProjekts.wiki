@@ -12,7 +12,7 @@ Apraksts (Pa nedēļām)
 
 3. Nedēļa (9.04.2019) Uztaisījām digitālā pulksteņa 3d moduli (kā izskatīsies).
 
-4. Nedēļa (16.04.2019)
+4. Nedēļa (16.04.2019) Mūsu aizķeršanās ir digitālā pulksteņa kods, ar kuru mēs cenšamies salabot.
 
 5. Nedēļa (23.04.2019)
 
