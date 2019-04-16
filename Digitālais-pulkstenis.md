@@ -21,6 +21,8 @@ Apraksts (Pa nedēļām)
 7. Nedēļa (7.05.2019)
 
 8. Nedēļa (14.05.2019)
+
+Problēmas: Mūsu vislielākā problēma ir atrast nepieciešamo digitālā pulksteņa kodu, lai displejs kustētos pēc pulksteņu laika. 
  
 
 
