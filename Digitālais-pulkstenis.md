@@ -10,7 +10,7 @@ Apraksts (Pa nedēļām)
 
 2. Nedēļa (2.04.2019) Sākām strādāt ar arduino un uztaisijām mazu paraugu uz breadboard. 
 
-3. Nedēļa (9.04.2019) Uztaisījām digitālā pulksteņa 3d moduli (kā izskatīsies) un dabūjām nepieciešamo kodu priekš ardino.
+3. Nedēļa (9.04.2019) Uztaisījām digitālā pulksteņa 3d moduli (kā izskatīsies).
 
 4. Nedēļa (16.04.2019)
 
