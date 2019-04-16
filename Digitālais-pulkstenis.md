@@ -23,6 +23,8 @@ Apraksts (Pa nedēļām)
 8. Nedēļa (14.05.2019)
 
 **Problēmas**: Mūsu vislielākā problēma ir atrast nepieciešamo digitālā pulksteņa kodu, lai displejs kustētos pēc pulksteņu laika. 
+
+**Progress**: Mēs esam tikuši līdz tam, ka izdomājām un uzstaisījām pulksteņa dizainu (kā viņš izskatīsies), un esam uztaisījuši mazu prototipa paraugu. 
  
 
 
