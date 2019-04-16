@@ -22,7 +22,7 @@ Apraksts (Pa nedēļām)
 
 8. Nedēļa (14.05.2019)
 
-Problēmas: Mūsu vislielākā problēma ir atrast nepieciešamo digitālā pulksteņa kodu, lai displejs kustētos pēc pulksteņu laika. 
+**Problēmas**: Mūsu vislielākā problēma ir atrast nepieciešamo digitālā pulksteņa kodu, lai displejs kustētos pēc pulksteņu laika. 
  
 
 
