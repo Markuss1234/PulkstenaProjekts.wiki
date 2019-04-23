@@ -14,7 +14,7 @@ Apraksts (Pa nedēļām)
 
 4. Nedēļa (16.04.2019) Mūsu aizķeršanās ir digitālā pulksteņa kods, ar kuru mēs cenšamies salabot.
 
-5. Nedēļa (23.04.2019)
+5. Nedēļa (23.04.2019) Mēs nevaram atrast pareizo kodu un tā ir liela problēma
 
 6. Nedēļa (30.04.2019)
 
