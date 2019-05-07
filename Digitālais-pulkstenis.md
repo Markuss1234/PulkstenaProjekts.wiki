@@ -1,11 +1,11 @@
-Projekta komanda - Gvido Jākobsons (Strādā ar modelēšanu), Markuss Vinogradovs (Strādā ar arduino).
+**Projekta komanda** - Gvido Jākobsons (Strādā ar modelēšanu), Markuss Vinogradovs (Strādā ar arduino).
 
-Projekta ideja: Izveidot digitālo pulksteni ar arduino un nano palīdzību. Uztaisīt tam dizainu lai izskatītos forši un to varētu izmantot.
+**Projekta ideja:** Izveidot digitālo pulksteni ar arduino un nano palīdzību. Uztaisīt tam dizainu lai izskatītos forši un to varētu izmantot.
 
 Komandas bilde:___
 
 
-Apraksts (Pa nedēļām)
+**Apraksts (Pa nedēļām)**
 1. Nedēļa **(26.03.2019)** izdomājām pulksteņa dizainu un kā tas izskatīsies un sākam domāt kā izveidot tā prototipu. Sākām aprakstīt mūsu idejas un lietas kas ir vajadzīgas.
 
 2. Nedēļa **(2.04.2019)** Sākām strādāt ar arduino un uztaisijām mazu paraugu uz breadboard. 
