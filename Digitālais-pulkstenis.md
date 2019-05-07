@@ -28,7 +28,7 @@ Komandas bilde:___
 
 ![Digitālā pulksteņa displejs (cik tālu tikām)](https://github.com/Markuss1234/PulkstenaProjekts/blob/master/Attēli/Digital%20clock's%20display.jpg)
 
-![Digitālā pulksteņa dizains](https://github.com/Markuss1234/PulkstenaProjekts/blob/master/Attēli/Digital%20clock's%20design.jpg)
+![Digitālā pulksteņa dizains]https://github.com/Markuss1234/PulkstenaProjekts/blob/master/Attēli/Digital%20clock's%20design.jpg
 
 
 
