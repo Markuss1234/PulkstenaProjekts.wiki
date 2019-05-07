@@ -2,7 +2,7 @@ Projekta komanda - Gvido Jākobsons (Strādā ar modelēšanu), Markuss Vinograd
 
 Projekta ideja: Izveidot digitālo pulksteni ar arduino un nano palīdzību. Uztaisīt tam dizainu lai izskatītos forši un to varētu izmantot.
 
-Komandas bilde:
+Komandas bilde:___
 
 
 Apraksts (Pa nedēļām)
@@ -12,7 +12,7 @@ Apraksts (Pa nedēļām)
 
 3. Nedēļa (9.04.2019) Uztaisījām digitālā pulksteņa 3d moduli (kā izskatīsies).
 
-4. Nedēļa (16.04.2019) Mūsu aizķeršanās ir digitālā pulksteņa kods, ar kuru mēs cenšamies salabot.
+4. Nedēļa (16.04.2019) Mūsu aizķeršanās ir digitālā pulksteņa kods, kuru mēs cenšamies salabot.
 
 5. Nedēļa (23.04.2019) Mēs nevaram atrast pareizo kodu un tā ir liela problēma
 
