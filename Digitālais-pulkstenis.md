@@ -27,7 +27,7 @@ Komandas bilde:___
 **Progress**: Mēs esam tikuši līdz tam, ka izdomājām un uzstaisījām pulksteņa dizainu (kā viņš izskatīsies), un esam uztaisījuši mazu prototipa paraugu. 
 
 ![Digitālā pulksteņa displejs (cik tālu tikām)
-](https://gi![Digitālā pulksteņa Dizains](https://github.com/Markuss1234/PulkstenaProjekts/blob/master/Attēli/Digital%20clock's%20design.jpg)
+[Digitālā pulksteņa Dizains](https://github.com/Markuss1234/PulkstenaProjekts/blob/master/Attēli/Digital%20clock's%20design.jpg)
 
 
 
